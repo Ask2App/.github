@@ -118,6 +118,22 @@ flowchart LR
 
 ---
 
+## 🛡️ New: a governed AI agent you can run (proof of concept)
+
+Get it from [ask2app.com](https://ask2app.com) by choosing two apps: **My Team: Chief of Staff Multi-Agent Platform** and **My Banking Core**. The proof is in My Team under `samples/WapBankProof`.
+
+**What it does:** a local AI model drafts a loan decision. Code refuses to record it or send the payment without a signed-in person's approval, an auditor model can only hold or withdraw, and each rule is reported as met, gap or unknown.
+
+**What it is not:**
+- A proof of concept on demo data, not a product or a certification.
+- Not legal advice, and it does not show that anyone complies with any law. Most findings stay "unknown".
+- No money moves: the bank builds and checks the ACH file and sends it nowhere.
+- The gate covers only what goes through it.
+
+**To run it** you need the .NET 11 SDK, PowerShell 7.4 or later and [Ollama](https://ollama.com) with `gemma4:latest`. Put the two app folders side by side as `MyTeam` and `CommunityCore` (or pass the bank's folder with `-Bank`), then run `./run.ps1` in `MyTeam/samples/WapBankProof`. Its README lists the steps.
+
+---
+
 ## 🌟 Flagship Reference Applications
 
 Ask2App maintains over **20+ production-grade reference solutions** showcasing real-world performance:
