@@ -134,6 +134,10 @@ Get it from [ask2app.com](https://ask2app.com) by choosing two apps: **My Team: 
 
 ---
 
+### My Team: checks on every draft
+
+My Team checks each AI draft with code (citations, money figures, totals, your own rules), retries a failed draft once, hides account and tax numbers in common formats, and records an evidence report per run. A passed check does not make a draft correct, the rules check is not legal advice, and chat alerts and connections to other apps have had limited testing.
+
 ## 🌟 Flagship Reference Applications
 
 Ask2App maintains over **20+ production-grade reference solutions** showcasing real-world performance:
